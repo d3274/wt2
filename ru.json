@@ -11581,5 +11581,11 @@
     "Item.WinterHearthCloak": "Скин плаща «Тёплый очаг»",
     "Item.WinterHearthCloak.Description": "Меняет внешний вид плаща. Можно найти в рождественских подарках.",
     "Item.WinterWhiteLynxCloak": "Скин плаща «Белая рысь»",
-    "Item.WinterWhiteLynxCloak.Description": "Меняет внешний вид плаща. Можно найти в рождественских подарках."
+    "Item.WinterWhiteLynxCloak.Description": "Меняет внешний вид плаща. Можно найти в рождественских подарках.",
+    "Item.UnlockAvatarWinterWatch": "Портреты «Зимний дозор»",
+    "Item.UnlockAvatarWinterWatch.Description": "Разблокирует два портрета для персонажа. Можно найти в рождественских подарках.",
+    "Item.UnlockAvatarYuletideHosts": "Портреты «Хозяева Йоля»",
+    "Item.UnlockAvatarYuletideHosts.Description": "Разблокирует два портрета для персонажа. Можно найти в рождественских подарках.",
+    "Avatar.YuletideHostMale": "Хозяин Йоля",
+    "Avatar.YuletideHostFemale": "Хозяйка Йоля"
 }
